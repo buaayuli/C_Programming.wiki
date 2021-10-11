@@ -31,4 +31,4 @@
 
 **13组:** 刘童 王钰棋 曹异⻜ 刘俊冶
 
-## [课程大纲及相关材料]()
+## [课程大纲](https://github.com/buaayuli/C_Programming/wiki/Syllabus-2021)
