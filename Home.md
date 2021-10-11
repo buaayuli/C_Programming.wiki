@@ -15,20 +15,86 @@
 
 ## 学生分组
 
-分组名单（第一位是组长）：
+**[分组名单](https://github.com/buaayuli/C_Programming/blob/1c55cb0dd9e4c6f082ddd740d526888b600ae59e/C%20Programming%20Language/%E5%AD%A6%E7%94%9F%E5%88%86%E7%BB%84.md)**
 
-**1组:** 吴杰 杨晓彤 秦琪瑶 连磊磊 ⻩喆 | **2组:** ⻢文海 吴佳屿  梁策  王淇 ⻢世腾
+---
 
-**3组:** 王楚浩 尚奕辰 崔英淏 邢洪菘 朱俊熠 | **4组:** 田家旭 欧阳浩然 孙菘锴 俞悦 刘佳欣
 
-**5组:** 夏浩洋 宗新哲 南懿容 韩淑雅 刘颐欣 | **6组:** 李新宇 张铁铮 刘乐洋 闫旭 刘明昊
+## 编程工具安装和配置：
 
-**7组:** 韩晓霞 章塑塑 邹晴 谢易霖 杨海欣 | **8组:** 陈昕悦 赵艳灵 张语桐 季秋吟 孟盈
+* **[Dev C++](https://github.com/buaayuli/C_Programming/blob/1a594cb733b2d6fe920bfff828c5006d53388765/C%20Programming%20Language/Installation/Dev-C++%E8%AF%A6%E7%BB%86%E5%AE%89%E8%A3%85%E6%B5%81%E7%A8%8B.docx)**
+* **[VSCode](https://github.com/buaayuli/C_Programming/blob/1a594cb733b2d6fe920bfff828c5006d53388765/C%20Programming%20Language/Installation/Mac%E4%B8%8BVSCode%E5%AE%89%E8%A3%85%E6%B5%81%E7%A8%8B.pages)**
 
-**9组:** 旷森楠 杨歆雨 熊炎炎 戴浩杰 吴眉影 | **10组:** 陈守萌 王皓宇 阳慧珊 ⻙欣璐 蒋晶菲
 
-**11组:** 高浩文 丛芷馨 叶童 杨舒宁 | **12组:** 刘国宸 许世铎 刘舒俊 于昊东
 
-**13组:** 刘童 王钰棋 曹异⻜ 刘俊冶
 
-## [课程大纲](https://github.com/buaayuli/C_Programming/wiki/Syllabus-2021)
+## 第1讲 绪论
+
+**内容纲要：**
+
+（1）计算机怎样理解信息
+
+（2）计算机硬件体系结构
+
+（3）程序设计简介
+
+（4）教学计划与考核要求
+
+**上课时间：9-24；9-26  讲义：[01_绪论.pdf](https://github.com/buaayuli/C_Programming/blob/e5e9b71e8b911ce742d99e2f9f4d4cb6fb56ba16/C%20Programming%20Language/Slides/01_%E7%BB%AA%E8%AE%BA.pdf)**
+
+**程序源码：**
+
+**上机练习（09-24）**
+
+  - \#1. 输出Hello world
+  - \#3. 比较两个整数的大小
+  - \#10. 温度转换
+
+**上机问题反馈: [09.24](https://github.com/buaayuli/C_Programming/blob/783edc9ea662bbc89c9273f5056009c342f02347/C%20Programming%20Language/Questions/09.24_Questions.md)**
+
+## 第2讲 认识C与编程准备
+
+**本讲提要：**
+
+（1）认识C语言
+
+（2）如何开始写C程序
+
+（3）C程序的基本结构
+
+**上课时间：9-26；9-28  讲义: [02_认识C与编程准备.pdf](https://github.com/buaayuli/C_Programming/blob/783edc9ea662bbc89c9273f5056009c342f02347/C%20Programming%20Language/Slides/02_%E8%AE%A4%E8%AF%86C%E4%B8%8E%E7%BC%96%E7%A8%8B%E5%87%86%E5%A4%87.pdf)**
+
+**程序源码：**
+
+**课后作业：9-28**
+
+  - \#4. 读入字符串并输出
+  - \#5. 切换字符大小写
+  - \#6. 浮点数求和
+
+
+
+## 第3讲 变量运算与输入输出
+
+**内容纲要：**
+
+（1）C语言的基本数据类型
+
+（2）C语言的输入和输出
+
+（3）C语言的运算符与表达式
+
+（4）数据表示存与类型转换
+
+**上课时间：9-28；10-08；   讲义: [03_变量运算与输入输出.pdf](https://github.com/buaayuli/C_Programming/blob/783edc9ea662bbc89c9273f5056009c342f02347/C%20Programming%20Language/Slides/03_%E5%8F%98%E9%87%8F%E8%BF%90%E7%AE%97%E4%B8%8E%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA.pdf)**
+
+**程序源码：**
+
+**上机练习：10-8**
+
+  - \#7. 求三角形面积（小组扩展：加入if语句判断是否构成三角形）
+  - \#8. 计算学分绩点（需要用到if语句）
+  - \#9. 按要求读入数据并输出
+  - 练习课堂上讲的例子：“谁做好事” +“鉴别6个案犯 
+
+**上机问题反馈： [10.08](https://github.com/buaayuli/C_Programming/blob/7718d96de77c01fb5f88f49969bf75b976c7346a/C%20Programming%20Language/Questions/10.08_Questions.md)**
