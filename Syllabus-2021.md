@@ -77,4 +77,4 @@
   - \#9. 按要求读入数据并输出
   - 练习课堂上讲的例子：“谁做好事” +“鉴别6个案犯 
 
-**上机问题反馈： [10.10](https://github.com/buaayuli/C_Programming/blob/783edc9ea662bbc89c9273f5056009c342f02347/C%20Programming%20Language/Slides/04_%E6%8E%A7%E5%88%B6%E8%AF%AD%E5%8F%A51.pdf)**
+**上机问题反馈： [10.10](https://github.com/buaayuli/C_Programming/blob/783edc9ea662bbc89c9273f5056009c342f02347/C%20Programming%20Language/Questions/10.10_Questions.md)**
