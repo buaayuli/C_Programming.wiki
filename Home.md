@@ -98,3 +98,22 @@
   - 练习课堂上讲的例子：“谁做好事” +“鉴别6个案犯 
 
 **上机问题反馈： [10.08](https://github.com/buaayuli/C_Programming/blob/7718d96de77c01fb5f88f49969bf75b976c7346a/C%20Programming%20Language/Questions/10.08_Questions.md)**
+
+
+## 第4讲 控制语句
+
+**本讲提要：**
+
+（1）逻辑思维与计算机解题
+
+（2）C语言的分支控制语句
+
+（3）C语言的循环控制语句
+
+**上课时间：10-12  讲义: [04_控制语句.pdf](https://github.com/buaayuli/C_Programming/blob/a4f295a47130d54069fafa6107d8afcba25f20b0/C%20Programming%20Language/Slides/04_%E6%8E%A7%E5%88%B6%E8%AF%AD%E5%8F%A5.pdf)**
+
+**程序源码：**
+
+**课后作业：10-12**
+
+  暂无
