@@ -113,6 +113,11 @@
 **上课时间：10-12  讲义: [04_控制语句.pdf](https://github.com/buaayuli/C_Programming/blob/a4f295a47130d54069fafa6107d8afcba25f20b0/C%20Programming%20Language/Slides/04_%E6%8E%A7%E5%88%B6%E8%AF%AD%E5%8F%A5.pdf)**
 
 **程序源码：**
+- [func.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/func.c)
+- [summing.c](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/summing.cpp)
+- [pyramid.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/pyramid.cpp)
+- [vowel.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/vowel.cpp)
+- [num_sys.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/num_sys.cpp)
 
 **课后作业：10-12**
 
