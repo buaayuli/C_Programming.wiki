@@ -20,7 +20,7 @@
 ---
 
 
-## 编程工具安装和配置：
+## 编程工具安装和配置
 
 * **[Dev C++](https://github.com/buaayuli/C_Programming/blob/1a594cb733b2d6fe920bfff828c5006d53388765/C%20Programming%20Language/Installation/Dev-C++%E8%AF%A6%E7%BB%86%E5%AE%89%E8%A3%85%E6%B5%81%E7%A8%8B.docx)**
 * **[VSCode](https://github.com/buaayuli/C_Programming/blob/1a594cb733b2d6fe920bfff828c5006d53388765/C%20Programming%20Language/Installation/Mac%E4%B8%8BVSCode%E5%AE%89%E8%A3%85%E6%B5%81%E7%A8%8B.pages)**
