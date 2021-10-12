@@ -42,7 +42,6 @@
 
 **上课时间：9-24；9-26  讲义：[01_绪论.pdf](https://github.com/buaayuli/C_Programming/blob/e5e9b71e8b911ce742d99e2f9f4d4cb6fb56ba16/C%20Programming%20Language/Slides/01_%E7%BB%AA%E8%AE%BA.pdf)**
 
-**程序源码：**
 
 **上机练习（09-24）**
 
@@ -65,6 +64,9 @@
 **上课时间：9-26；9-28  讲义: [02_认识C与编程准备.pdf](https://github.com/buaayuli/C_Programming/blob/783edc9ea662bbc89c9273f5056009c342f02347/C%20Programming%20Language/Slides/02_%E8%AE%A4%E8%AF%86C%E4%B8%8E%E7%BC%96%E7%A8%8B%E5%87%86%E5%A4%87.pdf)**
 
 **程序源码：**
+- [first.c](https://github.com/buaayuli/C_Programming/blob/bc44b9c988715b934124a769aa2ae42802bfbfe7/C%20Programming%20Language/Code/02/first.c)
+- [first_2.c](https://github.com/buaayuli/C_Programming/blob/bc44b9c988715b934124a769aa2ae42802bfbfe7/C%20Programming%20Language/Code/02/first_2.c)
+- [second.c](https://github.com/buaayuli/C_Programming/blob/bc44b9c988715b934124a769aa2ae42802bfbfe7/C%20Programming%20Language/Code/02/second.c)
 
 **课后作业：9-28**
 
@@ -89,6 +91,11 @@
 **上课时间：9-28；10-08；   讲义: [03_变量运算与输入输出.pdf](https://github.com/buaayuli/C_Programming/blob/783edc9ea662bbc89c9273f5056009c342f02347/C%20Programming%20Language/Slides/03_%E5%8F%98%E9%87%8F%E8%BF%90%E7%AE%97%E4%B8%8E%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA.pdf)**
 
 **程序源码：**
+- [cin_get.cpp](https://github.com/buaayuli/C_Programming/blob/f2a387a519fa785bb4ea56e611dee652ac45e1af/C%20Programming%20Language/Code/03/cin_get.cpp)
+- [cin_getline.cpp](https://github.com/buaayuli/C_Programming/blob/f2a387a519fa785bb4ea56e611dee652ac45e1af/C%20Programming%20Language/Code/03/cin_getline.cpp)
+- [getchar.cpp](https://github.com/buaayuli/C_Programming/blob/f2a387a519fa785bb4ea56e611dee652ac45e1af/C%20Programming%20Language/Code/03/getchar.cpp)
+- [gets.cpp](https://github.com/buaayuli/C_Programming/blob/f2a387a519fa785bb4ea56e611dee652ac45e1af/C%20Programming%20Language/Code/03/gets.cpp)
+- [sizeof.cpp](https://github.com/buaayuli/C_Programming/blob/f2a387a519fa785bb4ea56e611dee652ac45e1af/C%20Programming%20Language/Code/03/sizeof.cpp)
 
 **上机练习：10-8**
 
