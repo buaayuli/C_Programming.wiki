@@ -117,7 +117,7 @@
 
 （3）C语言的循环控制语句
 
-**上课时间：10-12  讲义: [04_控制语句.pdf](https://github.com/buaayuli/C_Programming/blob/a4f295a47130d54069fafa6107d8afcba25f20b0/C%20Programming%20Language/Slides/04_%E6%8E%A7%E5%88%B6%E8%AF%AD%E5%8F%A5.pdf)**
+**上课时间：10-12；10-15 讲义: [04_控制语句.pdf](https://github.com/buaayuli/C_Programming/blob/74f24fff9e637ad65f0c4dce02313a4e2b7b7dde/C%20Programming%20Language/Slides/04_%E6%8E%A7%E5%88%B6%E8%AF%AD%E5%8F%A5.pdf)**
 
 **程序源码：**
 - [func.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/func.c)
@@ -129,3 +129,11 @@
 **课后作业：10-12**
 
 - 用Switch语句，制作10086售后服务菜单，菜单内容见课程讲义
+
+**上机练习：10-15**
+
+- \#2. 输出Hello world加强版
+- \#256. 计算约数
+- \#257. 级数求和
+- \#287. 拆分数字
+- \#445. 奇数之和
