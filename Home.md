@@ -126,7 +126,7 @@
 - [vowel.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/vowel.cpp)
 - [num_sys.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/num_sys.cpp)
 
-==10-19==
+  (10-19)
 - [Classroom.cpp](https://github.com/buaayuli/C_Programming/blob/24200689a4a74c61925b38e470b702ec810c8cfa/C%20Programming%20Language/Code/04/Classroom.cpp)
 - [switch10086.cpp](https://github.com/buaayuli/C_Programming/blob/24200689a4a74c61925b38e470b702ec810c8cfa/C%20Programming%20Language/Code/04/switch10086.cpp)
 - [Goto.cpp](https://github.com/buaayuli/C_Programming/blob/24200689a4a74c61925b38e470b702ec810c8cfa/C%20Programming%20Language/Code/04/Goto.cpp)
@@ -137,6 +137,7 @@
 **课后作业：10-12**
 
 - 用Switch语句，制作10086售后服务菜单，菜单内容见课程讲义
+
 
 **上机练习：10-15**
 
@@ -153,3 +154,5 @@
 - \#178. 判断素数
 - \#293. 外侧元素求和
 - \#462. 统计字符
+
+  =Deadline: 2021-10-21 24:00=
