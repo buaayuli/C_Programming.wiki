@@ -117,7 +117,7 @@
 
 （3）C语言的循环控制语句
 
-**上课时间：10-12；10-15 讲义: [04_控制语句.pdf](https://github.com/buaayuli/C_Programming/blob/74f24fff9e637ad65f0c4dce02313a4e2b7b7dde/C%20Programming%20Language/Slides/04_%E6%8E%A7%E5%88%B6%E8%AF%AD%E5%8F%A5.pdf)**
+**上课时间：10-12；10-15；10-19 讲义: [04_控制语句.pdf](https://github.com/buaayuli/C_Programming/blob/74f24fff9e637ad65f0c4dce02313a4e2b7b7dde/C%20Programming%20Language/Slides/04_%E6%8E%A7%E5%88%B6%E8%AF%AD%E5%8F%A5.pdf)**
 
 **程序源码：**
 - [func.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/func.c)
@@ -125,6 +125,14 @@
 - [pyramid.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/pyramid.cpp)
 - [vowel.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/vowel.cpp)
 - [num_sys.cpp](https://github.com/buaayuli/C_Programming/blob/361785116cae3d9924aaa88f018f40d1124ab886/C%20Programming%20Language/Code/04/num_sys.cpp)
+
+==10-19==
+- [Classroom.cpp](https://github.com/buaayuli/C_Programming/blob/24200689a4a74c61925b38e470b702ec810c8cfa/C%20Programming%20Language/Code/04/Classroom.cpp)
+- [switch10086.cpp](https://github.com/buaayuli/C_Programming/blob/24200689a4a74c61925b38e470b702ec810c8cfa/C%20Programming%20Language/Code/04/switch10086.cpp)
+- [Goto.cpp](https://github.com/buaayuli/C_Programming/blob/24200689a4a74c61925b38e470b702ec810c8cfa/C%20Programming%20Language/Code/04/Goto.cpp)
+- [#287 拆分数字.cpp](https://github.com/buaayuli/C_Programming/blob/24200689a4a74c61925b38e470b702ec810c8cfa/C%20Programming%20Language/Code/04/%23287%20%E6%8B%86%E5%88%86%E6%95%B0%E5%AD%97.cpp)
+- [Little_Triangle.cpp](https://github.com/buaayuli/C_Programming/blob/24200689a4a74c61925b38e470b702ec810c8cfa/C%20Programming%20Language/Code/04/Lettle_Triangle.cpp)
+
 
 **课后作业：10-12**
 
@@ -139,3 +147,9 @@
 - \#445. 奇数之和
 
 **上机问题反馈： [10.15](https://github.com/buaayuli/C_Programming/blob/b2b7ce7b4992d49b4c3ca2d6b9778853eb51a42f/C%20Programming%20Language/Questions/10.15_Questions.md)**
+
+**课后作业：10-19**
+
+- \#178. 判断素数
+- \#293. 外侧元素求和
+- \#462. 统计字符
