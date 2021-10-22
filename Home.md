@@ -156,3 +156,11 @@
 - \#462. 统计字符
 
   =Deadline: 2021-10-21 24:00=
+
+**上机练习：10-22**
+
+- [\#139. 统计时间](https://github.com/buaayuli/C_Programming/blob/5b19429305ca7d8e148f53842d449322cb125ad2/C%20Programming%20Language/Code/yoj/139%E7%BB%9F%E8%AE%A1%E6%97%B6%E9%97%B4.c)
+- [\#184. 百钱买百鸡](https://github.com/buaayuli/C_Programming/blob/5b19429305ca7d8e148f53842d449322cb125ad2/C%20Programming%20Language/Code/yoj/184%E7%99%BE%E9%92%B1%E4%B9%B0%E7%99%BE%E9%B8%A1.c)
+- [\#185. 迭代法求平方根](https://github.com/buaayuli/C_Programming/blob/5b19429305ca7d8e148f53842d449322cb125ad2/C%20Programming%20Language/Code/yoj/185%E8%BF%AD%E4%BB%A3%E6%B3%95%E6%B1%82%E5%B9%B3%E6%96%B9%E6%A0%B9.c)
+- [\#442. 三个数比较大小](https://github.com/buaayuli/C_Programming/blob/5b19429305ca7d8e148f53842d449322cb125ad2/C%20Programming%20Language/Code/yoj/442%E4%B8%89%E4%B8%AA%E6%95%B0%E6%AF%94%E8%BE%83%E5%A4%A7%E5%B0%8F.c)
+- [\#443. 计算10！](https://github.com/buaayuli/C_Programming/blob/5b19429305ca7d8e148f53842d449322cb125ad2/C%20Programming%20Language/Code/yoj/443%E8%AE%A1%E7%AE%9710!.c)
