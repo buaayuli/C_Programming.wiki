@@ -166,3 +166,21 @@
 - [\#443. 计算10！](https://github.com/buaayuli/C_Programming/blob/5b19429305ca7d8e148f53842d449322cb125ad2/C%20Programming%20Language/Code/yoj/443%E8%AE%A1%E7%AE%9710!.c)
 
 **上机问题反馈： [10.22](https://github.com/buaayuli/C_Programming/blob/ce16a8817df4691493a9d17e32750b68fea9f05e/C%20Programming%20Language/Questions/10.22_Questions.md)**
+
+## 第5讲 数组
+
+**本讲提要：**
+
+（1）数组的概念、定义和初始化
+
+（2）二维数组
+
+（3）数组的排序问题
+
+（4）筛法求素数
+
+**上课时间：10-26 讲义: [05_数组.pdf](https://github.com/buaayuli/C_Programming/blob/4b41b9b4df55a0ad198109ae69df20ae9595d717/C%20Programming%20Language/Slides/05_%E6%95%B0%E7%BB%841.pdf)**
+
+**课后作业：10-26**
+
+- 大家重点把三个排序给预习一下，最好自己能先编一编，尤其是选择排序和冒泡排序，一定要熟练掌握
