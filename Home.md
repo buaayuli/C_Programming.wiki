@@ -165,4 +165,4 @@
 - [\#442. 三个数比较大小](https://github.com/buaayuli/C_Programming/blob/5b19429305ca7d8e148f53842d449322cb125ad2/C%20Programming%20Language/Code/yoj/442%E4%B8%89%E4%B8%AA%E6%95%B0%E6%AF%94%E8%BE%83%E5%A4%A7%E5%B0%8F.c)
 - [\#443. 计算10！](https://github.com/buaayuli/C_Programming/blob/5b19429305ca7d8e148f53842d449322cb125ad2/C%20Programming%20Language/Code/yoj/443%E8%AE%A1%E7%AE%9710!.c)
 
-**上机问题反馈： [10.22](https://github.com/buaayuli/C_Programming/blob/407a76d9346087d08cac7fad1df08e0e0796a084/C%20Programming%20Language/Questions/10.22_Questions.md)**
+**上机问题反馈： [10.22](https://github.com/buaayuli/C_Programming/blob/ce16a8817df4691493a9d17e32750b68fea9f05e/C%20Programming%20Language/Questions/10.22_Questions.md)**
