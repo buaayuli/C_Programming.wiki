@@ -184,3 +184,11 @@
 **课后作业：10-26**
 
 - 大家重点把三个排序给预习一下，最好自己能先编一编，尤其是选择排序和冒泡排序，一定要熟练掌握
+
+**上机练习：10-31**
+
+- [\#161. 数据加密](https://github.com/buaayuli/C_Programming/blob/2c9e7cfff6f978ca0ea645104806ec05efe1c5b3/C%20Programming%20Language/Code/yoj/161%E6%95%B0%E6%8D%AE%E5%8A%A0%E5%AF%86.c)
+- [\#195. 平均成绩](https://github.com/buaayuli/C_Programming/blob/2c9e7cfff6f978ca0ea645104806ec05efe1c5b3/C%20Programming%20Language/Code/yoj/195%E5%B9%B3%E5%9D%87%E6%88%90%E7%BB%A9%E6%8E%92%E5%BA%8F.c)
+- [\#260. 二分查找](https://github.com/buaayuli/C_Programming/blob/2c9e7cfff6f978ca0ea645104806ec05efe1c5b3/C%20Programming%20Language/Code/yoj/260%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE.c)
+- [\#307. 生辰八字](https://github.com/buaayuli/C_Programming/blob/2c9e7cfff6f978ca0ea645104806ec05efe1c5b3/C%20Programming%20Language/Code/yoj/307%E7%94%9F%E8%BE%B0%E5%85%AB%E5%AD%971.c)
+- [\#310. 同构数](https://github.com/buaayuli/C_Programming/blob/2c9e7cfff6f978ca0ea645104806ec05efe1c5b3/C%20Programming%20Language/Code/yoj/310%E5%90%8C%E6%9E%84%E6%95%B0.c)
