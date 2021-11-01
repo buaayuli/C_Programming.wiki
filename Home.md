@@ -197,4 +197,4 @@
 - [\#307. 生辰八字](https://github.com/buaayuli/C_Programming/blob/2c9e7cfff6f978ca0ea645104806ec05efe1c5b3/C%20Programming%20Language/Code/yoj/307%E7%94%9F%E8%BE%B0%E5%85%AB%E5%AD%971.c)
 - [\#310. 同构数](https://github.com/buaayuli/C_Programming/blob/2c9e7cfff6f978ca0ea645104806ec05efe1c5b3/C%20Programming%20Language/Code/yoj/310%E5%90%8C%E6%9E%84%E6%95%B0.c)
 
-**上机问题反馈： [10.29](https://github.com/buaayuli/C_Programming/blob/20e91aca0b9b38a21a70cc354fca62b7ef4db167/C%20Programming%20Language/Questions/10.29_Questions.md)**
+**上机问题反馈： [10.29](https://github.com/buaayuli/C_Programming/blob/c7a430d96858823fcf5154c1133827af67313964/C%20Programming%20Language/Questions/10.29_Questions.md)**
