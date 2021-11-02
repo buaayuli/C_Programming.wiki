@@ -179,7 +179,7 @@
 
 （4）筛法求素数
 
-**上课时间：10-26 讲义: [05_数组.pdf](https://github.com/buaayuli/C_Programming/blob/94aa1cc0822fc387b8ee5a641f6dbcf686f1ed12/C%20Programming%20Language/Slides/05_%E6%95%B0%E7%BB%84.pdf)**
+**上课时间：10-26; 10-29; 11-02 讲义: [05_数组.pdf](https://github.com/buaayuli/C_Programming/blob/94aa1cc0822fc387b8ee5a641f6dbcf686f1ed12/C%20Programming%20Language/Slides/05_%E6%95%B0%E7%BB%84.pdf)**
 
 **程序源码：**
 - [Big_sheep.cpp](https://github.com/buaayuli/C_Programming/blob/94aa1cc0822fc387b8ee5a641f6dbcf686f1ed12/C%20Programming%20Language/Code/05/Big_sheep.cpp)
