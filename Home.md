@@ -198,3 +198,37 @@
 - [\#310. 同构数](https://github.com/buaayuli/C_Programming/blob/2c9e7cfff6f978ca0ea645104806ec05efe1c5b3/C%20Programming%20Language/Code/yoj/310%E5%90%8C%E6%9E%84%E6%95%B0.c)
 
 **上机问题反馈： [10.29](https://github.com/buaayuli/C_Programming/blob/c7a430d96858823fcf5154c1133827af67313964/C%20Programming%20Language/Questions/10.29_Questions.md)**
+
+## 期中复习专题
+
+
+**上课时间：11-05 讲义:**
+
+**[期中复习专题-1（数值计算+统计分析).pdf](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Slides/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0%E4%B8%93%E9%A2%98-1%E3%80%90%E6%95%B0%E5%80%BC%E8%AE%A1%E7%AE%97+%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90%E3%80%91.pdf)** 
+
+**[期中复习专题-2（字符串）.pdf](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Slides/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0%E4%B8%93%E9%A2%98-2%E3%80%90%E5%AD%97%E7%AC%A6%E4%B8%B2%E3%80%91.pdf)**
+
+**课后作业：11-02**
+
+- [\#90. 刷题高手](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/90%E5%88%B7%E9%A2%98%E9%AB%98%E6%89%8B.c)
+- [\#91. 相似乐曲](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/91%E7%9B%B8%E4%BC%BC%E4%B9%90%E6%9B%B2.c)
+- [\#110. 回文字符串](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/110%E5%9B%9E%E6%96%87%E5%AD%97%E7%AC%A6%E4%B8%B2O.c)
+- [\#287. 拆分数字](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/287%E6%8B%86%E5%88%86%E6%95%B0%E5%AD%97O.c)
+- [\#304. 整数计数](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/304%E6%95%B4%E6%95%B0%E8%AE%A1%E6%95%B0O.c)
+- [\#308. 猪场分配-1](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/308%E7%8C%AA%E5%9C%BA%E5%88%86%E9%85%8D.c)  [猪场分配-2](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/308%E7%8C%AA%E5%9C%BA%E5%88%86%E9%85%8D2.c)
+- [\#461. 回文字等式](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/461%E5%9B%9E%E6%96%87%E6%95%B0%E7%AD%89%E5%BC%8F.c)
+- [\#484. 重复元素](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/484%E9%87%8D%E5%A4%8D%E5%85%83%E7%B4%A0O.c)
+- [\#493. 回文素数数位和](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Code/yoj/493%E5%9B%9E%E6%96%87%E7%B4%A0%E6%95%B0%E6%95%B0%E4%BD%8D%E5%92%8C.c)
+
+  =Deadline: 2021-11-06 12:00=
+
+**上机练习：11-05**
+
+- [\#290. 购物车相似性]()
+- [\#299. 质因数分解]()
+- [\#463. 字符串之差II]()
+- [\#492. 加法表达式]()
+
+  =Deadline: 2021-11-12 21:00=
+
+**上机问题反馈： [11.05](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Questions/11.05_Questions.md)**
