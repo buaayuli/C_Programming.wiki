@@ -204,9 +204,12 @@
 
 **上课时间：11-05 讲义:**
 
-**[期中复习专题-1（数值计算+统计分析).pdf](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Slides/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0%E4%B8%93%E9%A2%98-1%E3%80%90%E6%95%B0%E5%80%BC%E8%AE%A1%E7%AE%97+%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90%E3%80%91.pdf)** 
+**[期中复习专题-1（数值计算+统计分析).pdf](https://github.com/buaayuli/C_Programming/blob/33b7d7c721a64faf87c4552c5950cc23232e05cf/C%20Programming%20Language/Slides/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0%E4%B8%93%E9%A2%98-1%E3%80%90%E6%95%B0%E5%80%BC%E8%AE%A1%E7%AE%97+%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90%E3%80%91(1).pdf)** 
 
-**[期中复习专题-2（字符串）.pdf](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Slides/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0%E4%B8%93%E9%A2%98-2%E3%80%90%E5%AD%97%E7%AC%A6%E4%B8%B2%E3%80%91.pdf)**
+**[期中复习专题-2（字符串）.pdf](https://github.com/buaayuli/C_Programming/blob/33b7d7c721a64faf87c4552c5950cc23232e05cf/C%20Programming%20Language/Slides/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0%E4%B8%93%E9%A2%98-2%E3%80%90%E5%AD%97%E7%AC%A6%E4%B8%B2%E3%80%91(1).pdf)**
+
+**[期中复习专题-3（枚举、条件）.pdf](https://github.com/buaayuli/C_Programming/blob/33b7d7c721a64faf87c4552c5950cc23232e05cf/C%20Programming%20Language/Slides/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0%E4%B8%93%E9%A2%98-3%E3%80%90%E6%9E%9A%E4%B8%BE%E3%80%81%E6%9D%A1%E4%BB%B6%E3%80%91.pdf)**
+
 
 **课后作业：11-02**
 
