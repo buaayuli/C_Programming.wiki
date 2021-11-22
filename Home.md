@@ -202,7 +202,7 @@
 ## 期中复习专题
 
 
-**上课时间：11-05 讲义:**
+**上课时间：11-05 11-09 讲义:**
 
 **[期中复习专题-1（数值计算+统计分析).pdf](https://github.com/buaayuli/C_Programming/blob/33b7d7c721a64faf87c4552c5950cc23232e05cf/C%20Programming%20Language/Slides/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0%E4%B8%93%E9%A2%98-1%E3%80%90%E6%95%B0%E5%80%BC%E8%AE%A1%E7%AE%97+%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90%E3%80%91(1).pdf)** 
 
@@ -227,11 +227,49 @@
 
 **上机练习：11-05**
 
-- [\#290. 购物车相似性]()
-- [\#299. 质因数分解]()
-- [\#463. 字符串之差II]()
-- [\#492. 加法表达式]()
+- [\#290. 购物车共同性](https://github.com/buaayuli/C_Programming/blob/69d1036cf8659fa66ce93a3480b6f36ce78622de/C%20Programming%20Language/Code/yoj/290%E8%B4%AD%E7%89%A9%E8%BD%A6%E5%85%B1%E5%90%8C%E6%80%A7.c)
+- \#299. 质因数分解
+- \#463. 字符串之差II
+- [\#492. 加法表达式](https://github.com/buaayuli/C_Programming/blob/69d1036cf8659fa66ce93a3480b6f36ce78622de/C%20Programming%20Language/Code/yoj/492%E5%8A%A0%E6%B3%95%E8%A1%A8%E8%BE%BE%E5%BC%8F.c)
 
   =Deadline: 2021-11-12 21:00=
 
 **上机问题反馈： [11.05](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Questions/11.05_Questions.md)**
+
+**期中考试：11-12**
+
+- 自主练习
+
+2017期中： #292  #293  #294  #295  #296
+
+2018期中： #287  #288  #289  #290  #291
+
+2019期中A：#162  #163  #164  #165  #166
+
+2019期中B：#303  #304  #306  #307  #308
+
+2019期中C：#89   #90   #91   #309  #310
+
+2020期中： #490  #494  #491  #492  #493
+
+
+
+
+## 第6讲 函数
+
+**本讲提要：**
+
+（1）函数的基本用法
+
+（2）数组名作为函数参数
+
+（3）全局变量与局部变量
+
+（4）函数嵌套调用
+
+（5）函数应用实例
+
+**上课时间：11-16 讲义: [06_函数.pdf](https://github.com/buaayuli/C_Programming/blob/c8b76c491cd454dbb86a28b71bfad2b0a9a1146e/C%20Programming%20Language/Slides/06_%E5%87%BD%E6%95%B0.pdf)**
+
+
+**期中考试：11-19**
