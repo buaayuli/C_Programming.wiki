@@ -236,7 +236,7 @@
 
 **上机问题反馈： [11.05](https://github.com/buaayuli/C_Programming/blob/640ee4dc2b5e4a0d0c153d342f318085f0eeda65/C%20Programming%20Language/Questions/11.05_Questions.md)**
 
-**期中考试：11-12**
+**期中考试练习：11-12**
 
 - 自主练习
 
@@ -273,3 +273,35 @@
 
 
 **期中考试：11-19**
+
+
+## 第7讲 递归
+
+**本讲提要：**
+
+（1）初步递归
+
+（2）枚举、递推
+
+（3）函数变量
+
+（4）递推分析工具——与或图
+
+（5）查找排序与递归
+
+**上课时间：11-23 11-26 讲义: [07_递归-1.pdf](https://github.com/buaayuli/C_Programming/blob/5a5effb2a13b8189aefad2e62f764901e8dc643c/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-1.pdf)  [07_递归-2.pdf](https://github.com/buaayuli/C_Programming/blob/5a5effb2a13b8189aefad2e62f764901e8dc643c/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-2.pdf)**
+
+
+**课后作业：11-26**
+
+用函数风格重新写#658、#659
+
+**课后作业：11-26**
+
+- 继续完成周二布置的题目：其中考试#658和#659用函数风格(#Deadline 11-26)
+- 自由练习：求数组的最大数（根据课堂讲用递归风格），每个小组长交一份给助教(#Deadline 11-30)
+- 以下题目由友学网提交（#Deadline 11-26）：
+  - [\#119. 递归倒置字符数组]()
+  - [\#123. 汉诺塔]()
+  - [\#181. 奇怪的数列]()
+  - [\#278. 爬楼梯]()
