@@ -289,7 +289,7 @@
 
 （5）查找排序与递归
 
-**上课时间：11-23 11-26 讲义: [07_递归-1.pdf](https://github.com/buaayuli/C_Programming/blob/5a5effb2a13b8189aefad2e62f764901e8dc643c/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-1.pdf)  [07_递归-2.pdf](https://github.com/buaayuli/C_Programming/blob/5a5effb2a13b8189aefad2e62f764901e8dc643c/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-2.pdf)**
+**上课时间：11-23 11-26 讲义: [07_递归-1.pdf](https://github.com/buaayuli/C_Programming/blob/5a5effb2a13b8189aefad2e62f764901e8dc643c/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-1.pdf)  [07_递归-2.pdf](https://github.com/buaayuli/C_Programming/blob/458243cddefe1d2e2b56577914748f69694e7330/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-2.pdf)**
 
 
 **课后作业：11-23**
