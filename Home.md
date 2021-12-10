@@ -289,7 +289,7 @@
 
 （5）查找排序与递归
 
-**上课时间：11-23 11-26 讲义: [07_递归-1.pdf](https://github.com/buaayuli/C_Programming/blob/5a5effb2a13b8189aefad2e62f764901e8dc643c/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-1.pdf)  [07_递归-2.pdf](https://github.com/buaayuli/C_Programming/blob/458243cddefe1d2e2b56577914748f69694e7330/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-2.pdf)**
+**上课时间：11-23 11-26 11-30 12-03 12-07讲义: [07_递归-1.pdf](https://github.com/buaayuli/C_Programming/blob/5a5effb2a13b8189aefad2e62f764901e8dc643c/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-1.pdf)  [07_递归-2.pdf](https://github.com/buaayuli/C_Programming/blob/458243cddefe1d2e2b56577914748f69694e7330/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-2.pdf)  [00_递归练习题_2021-12-04.pdf](https://github.com/buaayuli/C_Programming/blob/cb1bf9bacaeec1e1877dc453298ae2e4a485ddea/C%20Programming%20Language/Slides/00_%E9%80%92%E5%BD%92%E7%BB%83%E4%B9%A0%E9%A2%98_%5B2021-12-04%5D.pdf)  [00_递归练习题_2021-12-04.pptx](https://github.com/buaayuli/C_Programming/blob/cb1bf9bacaeec1e1877dc453298ae2e4a485ddea/C%20Programming%20Language/Slides/00_%E9%80%92%E5%BD%92%E7%BB%83%E4%B9%A0%E9%A2%98_%5B2021-12-04%5D.pptx)**
 
 
 **课后作业：11-23**
@@ -305,3 +305,50 @@
   - [\#123. 汉诺塔]()
   - [\#181. 奇怪的数列]()
   - [\#278. 爬楼梯]()
+
+**课后作业：11-30 12-03**
+
+ - [\#117. 摘桃子]()
+ - [\#122. 迷宫]()
+ - [\#124. 滑雪]()
+ - [\#126. Travel]()
+ - [\#202. 分书问题]()
+ - [\#437. 寻找一卡通]()
+ - [\#672. 快速排序函数]()
+
+
+## 第8讲 结构体
+
+**本讲提要：**
+
+（1）为什么结构体
+
+（2）结构体定义与使用
+
+（3）结构体数组
+
+**上课时间：12-07 12-10 讲义: [08_结构体.pdf](https://github.com/buaayuli/C_Programming/blob/cb1bf9bacaeec1e1877dc453298ae2e4a485ddea/C%20Programming%20Language/Slides/08_%E7%BB%93%E6%9E%84%E4%BD%93.pdf)**
+
+**课后作业：12-03 12-10**
+
+ - \#90. 刷题高手（用结构体）
+ - \#91. 相似乐曲（用结构体）
+ - [\#163. 最大岛屿]()
+ - [\#320. 物体称重]()
+ - [\#565. GPA排名（用结构体）]()
+
+## 第9讲 指针
+
+**本讲提要：**
+
+（1）指针的基本概念
+
+（2）指针与数组
+
+（3）指针与字符串
+
+（4）指针与函数
+
+（5）指针与结构体
+
+**上课时间：12-10 讲义: [09_指针-1.pdf](https://github.com/buaayuli/C_Programming/blob/cb1bf9bacaeec1e1877dc453298ae2e4a485ddea/C%20Programming%20Language/Slides/09_%E6%8C%87%E9%92%88-1.pdf)**
