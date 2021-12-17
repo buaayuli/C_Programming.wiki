@@ -351,4 +351,4 @@
 
 （5）指针与结构体
 
-**上课时间：12-10 讲义: [09_指针-1.pdf](https://github.com/buaayuli/C_Programming/blob/cb1bf9bacaeec1e1877dc453298ae2e4a485ddea/C%20Programming%20Language/Slides/09_%E6%8C%87%E9%92%88-1.pdf)**
+**上课时间：12-10 讲义: [09_指针.pdf](https://github.com/buaayuli/C_Programming/blob/1309006fa444341412f49752bdf8df4c4e27b43c/C%20Programming%20Language/Slides/09_%E6%8C%87%E9%92%88.pdf)**
