@@ -289,7 +289,7 @@
 
 （5）查找排序与递归
 
-**上课时间：11-23 11-26 11-30 12-03 12-07讲义: [07_递归-1.pdf](https://github.com/buaayuli/C_Programming/blob/5a5effb2a13b8189aefad2e62f764901e8dc643c/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-1.pdf)  [07_递归-2.pdf](https://github.com/buaayuli/C_Programming/blob/458243cddefe1d2e2b56577914748f69694e7330/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-2.pdf)  [00_递归练习题_2021-12-04.pdf](https://github.com/buaayuli/C_Programming/blob/cb1bf9bacaeec1e1877dc453298ae2e4a485ddea/C%20Programming%20Language/Slides/00_%E9%80%92%E5%BD%92%E7%BB%83%E4%B9%A0%E9%A2%98_%5B2021-12-04%5D.pdf)  [00_递归练习题_2021-12-04.pptx](https://github.com/buaayuli/C_Programming/blob/cb1bf9bacaeec1e1877dc453298ae2e4a485ddea/C%20Programming%20Language/Slides/00_%E9%80%92%E5%BD%92%E7%BB%83%E4%B9%A0%E9%A2%98_%5B2021-12-04%5D.pptx)**
+**上课时间：11-23 11-26 11-30 12-03 12-07 12-10讲义: [07_递归-1.pdf](https://github.com/buaayuli/C_Programming/blob/5a5effb2a13b8189aefad2e62f764901e8dc643c/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-1.pdf)  [07_递归-2.pdf](https://github.com/buaayuli/C_Programming/blob/458243cddefe1d2e2b56577914748f69694e7330/C%20Programming%20Language/Slides/07_%E9%80%92%E5%BD%92-2.pdf)  [00_递归练习题_2021-12-04.pdf](https://github.com/buaayuli/C_Programming/blob/cb1bf9bacaeec1e1877dc453298ae2e4a485ddea/C%20Programming%20Language/Slides/00_%E9%80%92%E5%BD%92%E7%BB%83%E4%B9%A0%E9%A2%98_%5B2021-12-04%5D.pdf)  [00_递归练习题_2021-12-04.pptx](https://github.com/buaayuli/C_Programming/blob/cb1bf9bacaeec1e1877dc453298ae2e4a485ddea/C%20Programming%20Language/Slides/00_%E9%80%92%E5%BD%92%E7%BB%83%E4%B9%A0%E9%A2%98_%5B2021-12-04%5D.pptx)  [00_递归练习题_2021-12-10.pptx](https://github.com/buaayuli/C_Programming/blob/60d1042c5b1fe1ccdab21192914ad7c114a238fb/C%20Programming%20Language/Slides/00_%E9%80%92%E5%BD%92%E7%BB%83%E4%B9%A0%E9%A2%98_%5B2021-12-10%5D.pptx)**
 
 
 **课后作业：11-23**
@@ -301,20 +301,20 @@
 - 继续完成周二布置的题目：其中考试#658和#659用函数风格(#Deadline 11-26)
 - 自由练习：求数组的最大数（根据课堂讲用递归风格），每个小组长交一份给助教(#Deadline 11-30)
 - 以下题目由友学网提交（#Deadline 11-26）：
-  - [\#119. 递归倒置字符数组]()
-  - [\#123. 汉诺塔]()
-  - [\#181. 奇怪的数列]()
-  - [\#278. 爬楼梯]()
+  - \#119. 递归倒置字符数组
+  - \#123. 汉诺塔
+  - \#181. 奇怪的数列
+  - \#278. 爬楼梯
 
 **课后作业：11-30 12-03**
 
- - [\#117. 摘桃子]()
- - [\#122. 迷宫]()
- - [\#124. 滑雪]()
- - [\#126. Travel]()
- - [\#202. 分书问题]()
- - [\#437. 寻找一卡通]()
- - [\#672. 快速排序函数]()
+ - #117. 摘桃子
+ - #122. 迷宫
+ - #124. 滑雪
+ - #126. Travel
+ - #202. 分书问题
+ - #437. 寻找一卡通
+ - #672. 快速排序函数
 
 
 ## 第8讲 结构体
@@ -333,9 +333,9 @@
 
  - \#90. 刷题高手（用结构体）
  - \#91. 相似乐曲（用结构体）
- - [\#163. 最大岛屿]()
- - [\#320. 物体称重]()
- - [\#565. GPA排名（用结构体）]()
+ - #163. 最大岛屿
+ - #320. 物体称重
+ - #565. GPA排名（用结构体）
 
 ## 第9讲 指针
 
@@ -351,4 +351,53 @@
 
 （5）指针与结构体
 
-**上课时间：12-10 讲义: [09_指针.pdf](https://github.com/buaayuli/C_Programming/blob/1309006fa444341412f49752bdf8df4c4e27b43c/C%20Programming%20Language/Slides/09_%E6%8C%87%E9%92%88.pdf)**
+**上课时间：12-10 12-14 12-17 讲义: [09_指针.pdf](https://github.com/buaayuli/C_Programming/blob/06f0e331080ca61644189bc3ec16fa627b02ade5/C%20Programming%20Language/Slides/09_%E6%8C%87%E9%92%88.pdf)**
+
+
+**测验：12-17**
+
+ - \#593. encrypt
+ - \#594. find
+ - \#595. address
+ - \#597. matrix
+ - \#598. string（直接提交版）
+
+## 小测题目讲解
+
+**上课时间：12-21  讲义：[小测练习.pdf](https://github.com/buaayuli/C_Programming/blob/60d1042c5b1fe1ccdab21192914ad7c114a238fb/C%20Programming%20Language/Slides/%5B2021-12-17%5D_%E5%B0%8F%E6%B5%8B%E7%BB%83%E4%B9%A0.pdf)**
+
+
+## 期末复习专题
+### 上
+
+**本讲提要：**
+
+（1）章节内容
+
+（2）基础模块
+
+（3）题目类型
+
+**上课时间：12-24 讲义: [期末复习.pdf](https://github.com/buaayuli/C_Programming/blob/60d1042c5b1fe1ccdab21192914ad7c114a238fb/C%20Programming%20Language/Slides/%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0.pdf)**
+
+**自主练习：12-24**
+
+### 下
+
+**本讲提要：**
+
+（1）上周题目
+
+（2）梳理递归
+
+（3）往年题目
+
+（4）几点建议
+ 
+
+**上课时间：12-28 讲义: [期末复习2.pdf](https://github.com/buaayuli/C_Programming/blob/60d1042c5b1fe1ccdab21192914ad7c114a238fb/C%20Programming%20Language/Slides/%5B2021-12-28%5D_%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A02.pptx)**
+
+## 答疑
+**上课时间：12-31**
+
+**期末考试： 12-31**
